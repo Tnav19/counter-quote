@@ -3,9 +3,10 @@ export interface Job {
   customerName: string;
   material: string;
   createdDate: string;
+  designJson?: string | null;
 }
 
-export type NewJob = Pick<Job, 'customerName' | 'material'>;
+export type NewJob = Pick<Job, 'customerName' | 'material' | 'designJson'>;
 
 async function request<T>(path: string, method = 'GET', body?: unknown): Promise<T> {
   const response = await fetch(path, {

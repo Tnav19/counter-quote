@@ -11,5 +11,7 @@ public class Job
 
     public string Material { get; set; } = "";
 
+    [MaxLength(4096)]
+    public string? DesignJson { get; set; }
     public DateTime CreatedDate { get; set; }
 }
